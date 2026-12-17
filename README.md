@@ -59,14 +59,6 @@ Culverts and bridges are often missing from elevation-derived stream networks. M
 
 [Detection paper](https://doi.org/10.1016/j.envsoft.2025.106338) · [Classification paper](https://doi.org/10.3389/frai.2025.1561281) · [Case study](https://mikedidem.github.io/medidem/projects/drainage-crossing-detection/)
 
-### 💧 Groundwater surrogates: accuracy and conservation
-
-[**gw_surrogate_evaluation**](https://github.com/mikedidem/gw_surrogate_evaluation) · Lead author & developer · Manuscript under review
-
-A surrogate can reproduce hydraulic head at **R² > 0.999** and still fail to conserve water. I built a diagnostic framework comparing CNN, ConvLSTM and PINN surrogates against MODFLOW-2005 on two synthetic aquifers, measuring predictive error, governing-equation residuals, boundary behavior and mass balance together.
-
-The repository includes reproducible evaluators, benchmark configurations and tests. [Case study](https://mikedidem.github.io/medidem/projects/groundwater-surrogates/)
-
 ### 🌊 CHIRRP: groundwater scenarios in plain language
 
 [**chirrp**](https://github.com/mikedidem/chirrp) · Technical lead · Second author · Manuscript under review
@@ -77,6 +69,20 @@ The application integrates LangGraph scenario parsing, RAG and validated computa
 
 **PyTorch · FastAPI · Angular · Docker · LangGraph · RAG**<br>
 [Live demo](https://morule-hydro.hf.space) · [Case study](https://mikedidem.github.io/medidem/projects/chirrp/)
+
+### 💧 Groundwater surrogates: accuracy and conservation
+
+[**gw_surrogate_evaluation**](https://github.com/mikedidem/gw_surrogate_evaluation) · Lead author & developer · Manuscript under review
+
+A surrogate can reproduce hydraulic head at **R² > 0.999** and still fail to conserve water. I built a diagnostic framework comparing CNN, ConvLSTM and PINN surrogates against MODFLOW-2005 on two synthetic aquifers, measuring predictive error, governing-equation residuals, boundary behavior and mass balance together.
+
+The repository includes reproducible evaluators, benchmark configurations and tests. [Case study](https://mikedidem.github.io/medidem/projects/groundwater-surrogates/)
+
+### 🌱 Soil Swin-UNet
+
+[**soil**](https://github.com/mikedidem/soil) · Earlier work within GeoFewLab
+
+Swin-UNet experiments for drought forecasting across remote-sensing drought indices—part of my broader work with Earth-observation data and spatial deep learning.
 
 ---
 
