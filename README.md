@@ -54,7 +54,7 @@ Swin-UNet experiments for drought forecasting across remote-sensing drought indi
 
 ## 📚 Publications
 
-- **Edidem, M.**, Li, R., Kharazi, P. (2027). *[Beyond Accuracy: Conservation Diagnostics for Deep Learning Groundwater Surrogates](https://doi.org/10.1016/j.cageo.2026.106310)*. **Computers & Geosciences**, 219, 106310. [Code](https://github.com/mikedidem/gw_surrogate_evaluation)
+- **Edidem, M.**, Li, R., Kharazi, P. (2026). *[Beyond Accuracy: Conservation Diagnostics for Deep Learning Groundwater Surrogates](https://doi.org/10.1016/j.cageo.2026.106310)*. **Computers & Geosciences**, 219, 106310. [Code](https://github.com/mikedidem/gw_surrogate_evaluation)
 - **Edidem, M.**, Li, R., Kharazi, P. (2026). *[Neural-Operator Surrogates for Transient Groundwater Systems: Insights into Model Performance Trade-offs](https://doi.org/10.1016/j.advwatres.2026.105621)*. **Advances in Water Resources**, 105621. [Code](https://github.com/mikedidem/transient-groundwater-neural-operators) &middot; [Data](https://doi.org/10.6084/m9.figshare.35367898)
 - **Edidem, M.**, Xu, B., Li, R., Wu, D., Rekabdar, B., Wang, G. (2025). *[Identification of Drainage Crossings on High-Resolution Digital Elevation Models Using Explanatory Deep Learning Approaches](https://doi.org/10.3389/frai.2025.1561281)*. **Frontiers in Artificial Intelligence**
 - **Edidem, M.**, Li, R., Wu, D., Rekabdar, B., Wang, G. (2025). *[GeoAI-based Drainage Crossing Detection for Elevation-derived Hydrographic Mapping](https://doi.org/10.1016/j.envsoft.2025.106338)*. **Environmental Modelling & Software**
