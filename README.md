@@ -5,43 +5,7 @@
 
 [🌍 Portfolio](https://mikedidem.github.io/medidem/) · [📄 CV](https://docs.google.com/document/d/14kdMcDqHZe-kClINae_WIguH0JzedVTGU_pMqHedfeI/edit?usp=sharing) · [📚 Publications](https://mikedidem.github.io/medidem/publications/) · [📫 Email](mailto:edidemichael@gmail.com)
 
-## 🌟 About me
-
-I develop and evaluate AI and computational methods for scientific problems, translating complex physical and geospatial challenges into reproducible machine-learning systems and decision-support tools.
-
-My work spans computer vision, scientific machine learning, numerical simulation, and model evaluation. My ongoing research extends into multimodal AI, vision-language models, and agentic workflows, with an emphasis on integration and reliability.
-
-With a background in geomatics, I bring a spatial perspective to machine learning, connecting terrain, remote sensing and environmental modeling in my research.
-
-- 🔭 Currently exploring **multimodal geospatial representation learning, scientific ML, vision-language models and agentic scientific workflows**. New VLM and agent projects are **in development**.
-- 💬 Ask me about **LiDAR/DEM analysis, drainage crossings, groundwater surrogates**, or making models easier to evaluate.
-- 📚 M.S., Geography & Environmental Resources (Geospatial AI), SIUC, **2024** · B.S., Geoinformatics & Surveying, University of Uyo, **2019**.
-
-✨ **My guiding idea:** “Learning from Earth’s complexity to build models we can trust and knowledge we can act on.”
-
----
-
-<!-- 🌐 Research Framework -->
-<p align="center">
-  <img src="assets/research-framework.svg"
-       alt="Computational AI connects geospatial intelligence, computer vision and multimodal AI, scientific machine learning and simulation, and AI systems and scientific applications" width="900"/>
-</p>
-
-
-## 🐍 Contribution Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-            srcset="https://raw.githubusercontent.com/mikedidem/mikedidem/output/github-contribution-grid-snake-dark.svg" />
-    <img alt="GitHub Contribution Snake"
-         src="https://raw.githubusercontent.com/mikedidem/mikedidem/output/github-contribution-grid-snake.svg"
-         width="100%" />
-  </picture>
-</p>
-
-
----
+I build and evaluate geospatial machine-learning systems for mapping infrastructure and modeling environmental processes. My work spans street imagery, LiDAR terrain data, and physics-informed groundwater simulation.
 
 ## 📝 Selected projects
 
@@ -98,6 +62,26 @@ Swin-UNet experiments for drought forecasting across remote-sensing drought indi
 [All publications and conference talks →](https://mikedidem.github.io/medidem/publications/)
 
 ---
+
+## 🌟 About me
+
+I develop and evaluate AI and computational methods for scientific problems, translating complex physical and geospatial challenges into reproducible machine-learning systems and decision-support tools.
+
+My work spans computer vision, scientific machine learning, numerical simulation, and model evaluation. My ongoing research extends into multimodal AI, vision-language models, and agentic workflows, with an emphasis on integration and reliability.
+
+With a background in geomatics, I bring a spatial perspective to machine learning, connecting terrain, remote sensing and environmental modeling in my research.
+
+- 🔭 Currently exploring **multimodal geospatial representation learning, scientific ML, vision-language models and agentic scientific workflows**. New VLM and agent projects are **in development**.
+- 💬 Ask me about **LiDAR/DEM analysis, drainage crossings, groundwater surrogates**, or making models easier to evaluate.
+- 📚 M.S., Geography & Environmental Resources (Geospatial AI), SIUC, **2024** · B.S., Geoinformatics & Surveying, University of Uyo, **2019**.
+
+✨ **My guiding idea:** “Learning from Earth’s complexity to build models we can trust and knowledge we can act on.”
+
+<!-- 🌐 Research Framework -->
+<p align="center">
+  <img src="assets/research-framework.svg"
+       alt="Computational AI connects geospatial intelligence, computer vision and multimodal AI, scientific machine learning and simulation, and AI systems and scientific applications" width="900"/>
+</p>
 
 ## 🔬 Current research
 
@@ -189,6 +173,20 @@ Developing and evaluating AI agents for scientific and computational workflows, 
 Physics-informed and data-driven surrogate modeling · Neural operators and spatiotemporal prediction · PDE-residual, boundary-condition, and mass-balance diagnostics · MODFLOW-2005, FloPy
 
 **Shown in:** [Groundwater conservation diagnostics](https://mikedidem.github.io/medidem/projects/groundwater-surrogates/) · [CHIRRP](https://mikedidem.github.io/medidem/projects/chirrp/)
+
+---
+
+## 🐍 Contribution Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+            srcset="https://raw.githubusercontent.com/mikedidem/mikedidem/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="GitHub Contribution Snake"
+         src="https://raw.githubusercontent.com/mikedidem/mikedidem/output/github-contribution-grid-snake.svg"
+         width="100%" />
+  </picture>
+</p>
 
 ## 🌐 Let’s connect
 
