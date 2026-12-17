@@ -82,7 +82,7 @@ The repository includes reproducible evaluators, benchmark configurations and te
 
 [**soil**](https://github.com/mikedidem/soil) · Earlier work within GeoFewLab
 
-Swin-UNet experiments for drought forecasting across remote-sensing drought indices—part of my broader work with Earth-observation data and spatial deep learning.
+Swin-UNet experiments for drought forecasting across remote-sensing drought indices—part of my broader work with Earth-observation data and spatiotemporal deep learning.
 
 ---
 
