@@ -49,7 +49,7 @@ With a background in geomatics, I bring a spatial perspective to machine learnin
 
 [**road-features-dinov3**](https://github.com/mikedidem/road-features-dinov3) · [Interactive map](https://mikedidem.github.io/road-features-dinov3/)
 
-I fine-tuned DINOv3 to segment roads, poles, traffic signs, and traffic lights. After auditing the labels, I compared joint training, model merging, and ensembles on held-out BDD100K and Mapillary Vistas images. A prototype uses VGGT to turn detections from a single drive into georeferenced map objects.
+I fine-tuned DINOv3 to segment roads, poles, traffic signs and traffic lights in street imagery. After a label audit, I compared joint training, weight merging and output ensembles on held-out BDD100K and Mapillary Vistas test sets, with bootstrap confidence intervals. A prototype then turns the detections in a phone video into georeferenced map objects and checks them against OpenStreetMap.
 
 ### 🛰️ Drainage crossings: finding what terrain hides
 
