@@ -36,11 +36,13 @@ The application integrates LangGraph scenario parsing, RAG and validated computa
 
 ### 💧 Groundwater surrogates: accuracy and conservation
 
-[**gw_surrogate_evaluation**](https://github.com/mikedidem/gw_surrogate_evaluation) · Lead author & developer · Published
+[**gw_surrogate_evaluation**](https://github.com/mikedidem/gw_surrogate_evaluation) · Lead author & developer · Published in *Computers & Geosciences* (2026)
 
 A surrogate can reproduce hydraulic head at **R² > 0.999** and still fail to conserve water. I built a diagnostic framework comparing CNN, ConvLSTM and PINN surrogates against MODFLOW-2005 on two synthetic aquifers, measuring predictive error, governing-equation residuals, boundary behavior and mass balance together.
 
-The repository includes reproducible evaluators, benchmark configurations and tests. [Case study](https://mikedidem.github.io/medidem/projects/groundwater-surrogates/)
+The repository includes reproducible evaluators, benchmark configurations and tests.
+
+[Paper](https://doi.org/10.1016/j.cageo.2026.106310) · [Case study](https://mikedidem.github.io/medidem/projects/groundwater-surrogates/)
 
 ### 🌱 Soil Swin-UNet
 
@@ -52,6 +54,7 @@ Swin-UNet experiments for drought forecasting across remote-sensing drought indi
 
 ## 📚 Publications
 
+- **Edidem, M.**, Li, R., Kharazi, P. (2026). *[Beyond Accuracy: Conservation Diagnostics for Deep Learning Groundwater Surrogates](https://doi.org/10.1016/j.cageo.2026.106310)*. **Computers & Geosciences**
 - **Edidem, M.**, Xu, B., Li, R., Wu, D., Rekabdar, B., Wang, G. (2025). *[Identification of Drainage Crossings on High-Resolution Digital Elevation Models Using Explanatory Deep Learning Approaches](https://doi.org/10.3389/frai.2025.1561281)*. **Frontiers in Artificial Intelligence**
 - **Edidem, M.**, Li, R., Wu, D., Rekabdar, B., Wang, G. (2025). *[GeoAI-based Drainage Crossing Detection for Elevation-derived Hydrographic Mapping](https://doi.org/10.1016/j.envsoft.2025.106338)*. **Environmental Modelling & Software**
 - Nazeri, A., Godwin, D.W., Panteleaki, A.M., Anagnostopoulos, I., **Edidem, M.**, Li, R., Shu, T. (2025). *[Exploration of TPU Architectures for the Optimized Transformer in Drainage Crossing Detection](https://doi.org/10.1109/BigData62323.2024.10826077)*. Proceedings of 2024 IEEE International Conference on Big Data
