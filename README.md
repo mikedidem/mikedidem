@@ -45,6 +45,20 @@ With a background in geomatics, I bring a spatial perspective to machine learnin
 
 ## 📝 Selected projects
 
+### 🛣️ Road features from street imagery
+
+[**road-features-dinov3**](https://github.com/mikedidem/road-features-dinov3) · [Interactive map](https://mikedidem.github.io/road-features-dinov3/)
+
+I fine-tuned DINOv3 to segment roads, poles, traffic signs, and traffic lights. After auditing the labels, I compared joint training, model merging, and ensembles on held-out BDD100K and Mapillary Vistas images. A prototype uses VGGT to turn detections from a single drive into georeferenced map objects.
+
+### 🛰️ Drainage crossings: finding what terrain hides
+
+[**Detection code**](https://github.com/GeoFewLab/Drainage_CrossingDet) · [**Classification code**](https://github.com/GeoFewLab/Drainge_CrossingClassification) · First author of two 2025 papers
+
+Culverts and bridges are often missing from elevation-derived stream networks. My research uses high-resolution LiDAR DEMs and terrain derivatives to classify and locate drainage crossings, with Grad-CAM to examine the features driving predictions. The best classification configuration reached **97.9% accuracy within the study watershed**; geographic transfer is a separate research question.
+
+[Detection paper](https://doi.org/10.1016/j.envsoft.2025.106338) · [Classification paper](https://doi.org/10.3389/frai.2025.1561281) · [Case study](https://mikedidem.github.io/medidem/projects/drainage-crossing-detection/)
+
 ### 💧 Groundwater surrogates: accuracy and conservation
 
 [**gw_surrogate_evaluation**](https://github.com/mikedidem/gw_surrogate_evaluation) · Lead author & developer · Manuscript under review
@@ -63,20 +77,6 @@ The application integrates LangGraph scenario parsing, RAG and validated computa
 
 **PyTorch · FastAPI · Angular · Docker · LangGraph · RAG**<br>
 [Live demo](https://morule-hydro.hf.space) · [Case study](https://mikedidem.github.io/medidem/projects/chirrp/)
-
-### 🛰️ Drainage crossings: finding what terrain hides
-
-[**Detection code**](https://github.com/GeoFewLab/Drainage_CrossingDet) · [**Classification code**](https://github.com/GeoFewLab/Drainge_CrossingClassification) · First author of two 2025 papers
-
-Culverts and bridges are often missing from elevation-derived stream networks. My research uses high-resolution LiDAR DEMs and terrain derivatives to classify and locate drainage crossings, with Grad-CAM to examine the features driving predictions. The best classification configuration reached **97.9% accuracy within the study watershed**; geographic transfer is a separate research question.
-
-[Detection paper](https://doi.org/10.1016/j.envsoft.2025.106338) · [Classification paper](https://doi.org/10.3389/frai.2025.1561281) · [Case study](https://mikedidem.github.io/medidem/projects/drainage-crossing-detection/)
-
-### 🌱 Soil Swin-UNet
-
-[**soil**](https://github.com/mikedidem/soil) · Earlier work within GeoFewLab
-
-Swin-UNet experiments for drought forecasting across remote-sensing drought indices—part of my broader work with Earth-observation data and spatial deep learning.
 
 ---
 
